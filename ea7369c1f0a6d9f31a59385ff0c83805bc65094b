@@ -39,6 +39,30 @@
       },
       "revId": "ea7369c1f0a6d9f31a59385ff0c83805bc65094b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cd81965_5330870d",
+        "filename": "parts/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 36297
+      },
+      "writtenOn": "2026-12-10T10:03:05Z",
+      "side": 1,
+      "message": "I used an LLM for web searches and translating commit messages. I’ll add an LLM attribution where necessary, and I’ll continue doing so in the future. Thanks for review.\n```suggestion\n        android:directBootAware\u003d\"true\"\n```",
+      "parentUuid": "2b9e4cc1_ac977308",
+      "range": {
+        "startLine": 20,
+        "startChar": 8,
+        "endLine": 20,
+        "endChar": 38
+      },
+      "revId": "ea7369c1f0a6d9f31a59385ff0c83805bc65094b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
