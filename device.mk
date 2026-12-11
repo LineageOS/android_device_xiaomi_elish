@@ -6,18 +6,11 @@
 # A/B
 TARGET_IS_VAB := true
 
-# No vibrator motor on elish
-TARGET_DISABLE_VIBRATOR := true
-
 # Is tablet
 TARGET_IS_TABLET := true
 
 # Inherit from sm8250-common
 $(call inherit-product, device/xiaomi/sm8250-common/kona.mk)
-
-# No vibrator motor on elish
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/unavailable-features.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/unavailable-features.xml
 
 # AAPT
 PRODUCT_AAPT_CONFIG := normal
