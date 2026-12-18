@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "965ca2db_b22d8af5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-18T18:03:28Z",
+      "side": 1,
+      "message": "Then it should be something like \"Drop unsupported torch handling\".",
+      "range": {
+        "startLine": 7,
+        "startChar": 7,
+        "endLine": 7,
+        "endChar": 26
+      },
+      "revId": "1325d94a7a13a42f46ef61b264981fa34ff8fd0b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8dc8717e_ddf4ed95",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -32,6 +55,24 @@
       "side": 1,
       "message": "I\u0027ve checked vendor blobs and Lineage source, and found no usage of the `max_brightness` node — only `brightness` is used.",
       "parentUuid": "8dc8717e_ddf4ed95",
+      "revId": "1325d94a7a13a42f46ef61b264981fa34ff8fd0b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f5f4830_13bbd3c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-18T18:03:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "664a2ce1_42a46ff0",
       "revId": "1325d94a7a13a42f46ef61b264981fa34ff8fd0b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
