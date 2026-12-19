@@ -8,6 +8,7 @@ TARGET_IS_VAB := true
 
 # Is tablet
 TARGET_IS_TABLET := true
+TARGET_SUPPORTS_TELEPHONY := false
 
 # Inherit from sm8250-common
 $(call inherit-product, device/xiaomi/sm8250-common/kona.mk)
@@ -30,9 +31,6 @@ PRODUCT_PACKAGES += \
     libMegviiFacepp-0.5.2 \
     libmegface \
     libpiex_shim
-
-# Fingerprint
-TARGET_SUPPORTS_FINGERPRINT := true
 
 # Parts
 PRODUCT_PACKAGES += \
